@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hello, I'm Ireland625
 
-<!--
-**Ireland625/Ireland625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · TypeScript & Node.js
 
-Here are some ideas to get you started:
+I'm a cloud engineer. Small tools, big plans. Writing from Salzburg Austria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off-screen
+
+- Big on trail running
+- Collecting hobbies faster than time
+
+## Fun fact
+
+- ⚡ I think naming things is the hard part.
+
+## A few things about me
+
+- 🌱 Learning Latvian and Croatian
+- 💬 Ask me about testing
+
+## Toolbox
+
+- C#
+- Kotlin
+- Dart
+- Rust & Linux
+- Python & pandas
+- PHP
+
+## What I'm up to
+
+- 📚 Learning OCaml and Go
+- 🔨 Building a browser extension
+- 🧪 Exploring Linux
